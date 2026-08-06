@@ -32,7 +32,6 @@ This Power BI dashboard analyzes pizza sales performance using sales transaction
 Pizza Sales Dataset
 
 ## Project Preview
-
 <img width="921" height="509" alt="pizza sales dashboard screenshort" src="https://github.com/user-attachments/assets/4f9b3d24-a048-4b8e-9682-5ddb9589fc99" />
 
 
